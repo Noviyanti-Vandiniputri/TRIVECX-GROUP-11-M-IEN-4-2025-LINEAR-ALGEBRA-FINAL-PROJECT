@@ -191,7 +191,7 @@ def home():
             </div>""")
             with st.container(key="ctas", horizontal=True, gap="small", wrap=False):
                 st.button(
-                    "Vector operations",
+                    "Vector operations & Visualization",
                     icon=":material/arrow_forward:",
                     icon_position="right",
                     type="primary",
@@ -200,7 +200,7 @@ def home():
                     key="openv",
                 )
                 st.button(
-                    "Transformations",
+                    "Geometric Transformations",
                     icon=":material/arrow_forward:",
                     icon_position="right",
                     on_click=go,
