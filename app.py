@@ -250,8 +250,8 @@ def components(tag, defaults, n, col):
                 values.append(
                     st.number_input(
                         f"{tag} {axis}",
-                        -100.0,
-                        100.0,
+                        -10000.0,
+                        10000.0,
                         float(defaults[j]),
                         step=1.0,
                         key=key,
@@ -296,8 +296,8 @@ def vectors():
             k = (
                 st.number_input(
                     "Scalar k",
-                    -100.0,
-                    100.0,
+                    -10000.0,
+                    10000.0,
                     2.0,
                     step=0.5,
                     key=wid("v_scale"),
