@@ -113,7 +113,7 @@ def guide():
     )
     st.markdown("**Vector operations**")
     st.write(
-        "Choose an operation and a dimension. Enter each component between −10000 and 10000 and press Enter. Use a decimal point for fractions. The cross product switches to 3D automatically."
+        "Choose an operation and a dimension. Enter each component without limitation number and press Enter. Use a decimal point for fractions. The cross product switches to 3D automatically."
     )
     st.write(
         "Drag to pan a 2D plot or rotate a 3D plot. Hover over the plot for zoom controls. Double-click to reset the view."
